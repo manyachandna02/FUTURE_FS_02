@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Floral Maxi Dress",
+    "image": "/dress1.jpg",
+    "price": 1299
+  },
+  {
+    "id": 2,
+    "name": "Cotton Kurti",
+    "image": "/kurti1.jpg",
+    "price": 899
+  }
+]
